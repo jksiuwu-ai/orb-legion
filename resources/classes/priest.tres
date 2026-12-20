@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ClassConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/class_config.gd" id="1_cfg"]
+
+[resource]
+script = ExtResource("1_cfg")
+class_type = 3
+display_name = "牧師"
+short_label = "牧"
+symbol_shape = "cross"
+primary_color = Color(0.85, 0.66, 0.12, 1)
+accent_color = Color(1, 0.95, 0.72, 1)

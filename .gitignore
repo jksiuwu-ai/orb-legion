@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Export builds
+export_web/
+*.pck
+*.wasm
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
